@@ -164,7 +164,7 @@ const PROJECTS = [
   {
     title: "Enhancing LLM Legal & Regulatory Reasoning",
     year: 2026,
-    description: "A work in progress. As a project for one of my AI classes, my goal is to fix some of the current pitfalls of LLM legal and regulatory reasoning, primarily the 49% hallucination rate. Utilizing a vector database representing relations between legal objects, this can serve as context for the LLM. Results pending.",
+    description: "As a research project for one of my AI classes, my goal was to fix some of the current pitfalls of LLM legal and regulatory reasoning, primarily the 49% hallucination rate. Utilizing a vector-graph database (hosted on Neo4j) representing hierarchical and semantic relations between legal objects as directed acyclic graphs, this can serve as context for the LLM when traversed via Graph-RAG. When tested against a queries over a test set of legal codes the LLM with Graph-RAG context had 17% increased accuracy over a base LLM with no Graph-RAG context. Answer quality also increased with the LLM provided the Graph-RAG traversal context answering with more details, edge cases to look out for, and accurate citations.",
     tags: ["AI", "LLM", "Database"],
   },
   {
